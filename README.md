@@ -20,8 +20,10 @@ Helmod as a **Foundation beacon**, with Stable Foundations' own values.
 On recipes that don't allow productivity, Helmod refuses the full module and offers only the **"no productivity"**
 module. It still gives the speed and energy bonus, as Stable Foundations does in game.
 
-To give a whole block the foundation, use Helmod's "apply on block / line" in the beacon panel. To add it to every
-new recipe of that machine type, use "Set default" (the star).
+Helmod's "apply on block / line" buttons in the beacon panel copy the recipe's whole beacon list, so they
+**replace the beacons the other recipes already have**. Use them to spread the Foundation beacon only when the
+other recipes have no beacons of their own (or the same ones); otherwise add it recipe by recipe. "Set default"
+(the star) makes this recipe's beacons the default for new recipes.
 
 ## What it follows
 

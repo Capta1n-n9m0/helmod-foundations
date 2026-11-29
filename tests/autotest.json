@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "sf": ["StableFoundations"],
+    "sf-helmod": ["StableFoundations", "helmod"]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "helmod-foundations",
+  "version": "1.0.0",
+  "title": "Helmod Foundations",
+  "author": "Capta1n_n9m0",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1",
+    "? StableFoundations >= 1.7.0",
+    "? helmod >= 2.3.6"
+  ],
+  "description": "Plan with Stable Foundations' floor-tile bonus in Helmod: each distinct foundation bonus appears as a \"Foundation\" beacon in Helmod's recipe editor, named after its floor tiles and carrying Stable Foundations' own bonus values. Planning only; the beacons cannot be built."
+}
